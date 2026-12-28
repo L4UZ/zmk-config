@@ -81,10 +81,11 @@
 
         extra_layer_1 {
             display-name = "EXTRA 1";
+            // Right half "/": bootloader. Runs on the half the key is on.
             bindings = <
                 &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans
                 &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans
-                &trans &trans &trans &trans &trans &trans               &trans &trans &trans &trans &trans &trans
+                &trans &trans &trans &trans &trans &trans               &trans &trans &trans &trans &bootloader &trans
                                      &trans &trans &trans               &trans &trans &trans       
             >;
         };
